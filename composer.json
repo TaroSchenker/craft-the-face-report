@@ -2,7 +2,7 @@
   "name": "thefacereport/craft-face-shape-style-finder",
   "description": "Offline 4-question face shape proportion finder (81 paths, 6 shapes) with eyewear, hairstyle, and beard style guides as a Craft CMS Twig variable and widget.",
   "type": "craft-plugin",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "license": "MIT",
   "homepage": "https://thefacereport.com/",
   "keywords": [
@@ -42,8 +42,8 @@
   "extra": {
     "name": "Face Shape Style Finder",
     "handle": "face-shape-style-finder",
-    "developer": "The Face Report",
-    "developerUrl": "https://thefacereport.com/",
+    "developer": "Known by One",
+    "developerUrl": "https://knownbyone.com",
     "documentationUrl": "https://thefacereport.com/developers",
     "changelogUrl": "https://raw.githubusercontent.com/TaroSchenker/craft-the-face-report/main/CHANGELOG.md",
     "hasCpSettings": false,
